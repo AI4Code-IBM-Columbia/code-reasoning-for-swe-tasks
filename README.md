@@ -10,23 +10,23 @@ Our contributions are: (1) to the best of our knowledge, the first dedicated sur
 
 ## Overview
 
-![Overview](fig-1.png)
+![Overview](paper/figures/fig-1.png)
 
 ## Survey Methodology
 
-![Figure 2: Survey methodology](fig-2.png)
+![Figure 2: Survey methodology](paper/figures/fig-2.png)
 
 ## Taxonomy
 
 This survey organizes code reasoning research along two axes: **Techniques** and **Tasks**.
 
-![Figure 3: Code Reasoning Taxonomy](fig-3.png)
+![Figure 3: Code Reasoning Taxonomy](paper/figures/fig-3.png)
 
 ### Hybrid Approaches
 
 Many state-of-the-art approaches combine multiple reasoning techniques:
 
-![Table 2: Hybrid Approaches - Techniques Used](tab-2.png)
+![Table 2: Hybrid Approaches - Techniques Used](paper/figures/tab-2.png)
 
 ### Code Reasoning Techniques
 
