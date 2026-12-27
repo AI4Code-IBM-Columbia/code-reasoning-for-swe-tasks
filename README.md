@@ -62,6 +62,7 @@ Many state-of-the-art approaches combine multiple reasoning techniques:
 
 **Training with Feedback**
 - [LEVER (Learning to Verify)](https://proceedings.mlr.press/v202/ni23a.html) - Ni et al., 2023
+- [RLTF (Reinforcement Learning from Unit Test Feedback)](https://arxiv.org/abs/2307.04349) - Liu et al., 2023
 - [CYCLE](https://doi.org/10.1145/3689992) - Ding et al., 2024a
 - [LeDex](https://arxiv.org/abs/2405.18649) - Jiang et al., 2025
 
